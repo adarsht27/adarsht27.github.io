@@ -1,43 +1,33 @@
 ---
 title: About
 seo:
-  title: About Me
-  description: Learn more about the person behind the website and embark on a journey of inspiration and shared experiences.
-  image:
-    src: '../../assets/images/about.jpg'
-    alt: A person sitting at a desk in front of a computer
+  title: About
+  description: Background, methods and skills of Adarsh Tripathi, MDS student at the Hertie School in Berlin.
 ---
 
-![Alt text for image](../../assets/images/about.jpg)
+I am an MPP and MDS student at the Hertie School in Berlin. Trained as Public Policy and worked as Bureaucrat, my work sits where public policy, machine learning and AI evaluation come together. Currently I evaluate AI systems in experimental settings, fine-tune language models on Hugging Face, and study how algorithmic systems shape policy outcomes.
 
-**Note!:** This about page is entirely fictional and created for the purpose of showcasing [Dante Astro.js theme functionality](https://justgoodui.com/astro-themes/dante/).
+## Background
 
-## Ethan Donovan - Web Developer based in Estonia
+- **MPP thesis:** *Organising AI Governance Under Divergent Regulatory Frameworks: A Comparative Study of German and UK Firms Under the EU AI Act and the UK Principles-Based Approach.* The [AI Governance Compass](/projects/ai-governance-compass) was built alongside it.
+- **Quantitative:** regression, causal inference (IV, DiD) and time-series forecasting (ARIMA, Holt-Winters) in R and Python.
+- **Modelling:** agent-based models in NetLogo and Python.
+- **Qualitative:** interview and document analysis with MaxQDA.
 
-**Greetings!** I'm Ethan Donovan, a passionate web developer residing in the picturesque landscapes of [Estonia](https://en.wikipedia.org/wiki/Estonia). With a keen eye for design and a love for crafting seamless digital experiences, I bring a unique blend of creativity and technical expertise to the world of web development.
+## Skills
 
-## Skills and Expertise
+**Languages and tools:** Python, R, Git, ArcGIS, QGIS
 
-I specialize in front-end and back-end development, utilizing the latest technologies to build responsive and user-friendly websites. My proficiency includes **HTML**, **CSS**, **JavaScript**, and frameworks such as **Astro.js** for dynamic and interactive user interfaces. On the server side, I'm well-versed in Node.js and have experience with database management systems like MongoDB.
+**Data and ML:** scikit-learn, pandas, numpy, ggplot2, tidyverse, Jupyter
 
-## Innovation and Problem-Solving
+**LLMs and fine-tuning:** PyTorch, Hugging Face Transformers, PEFT / LoRA, Unsloth, bitsandbytes
 
-I thrive on solving complex problems and transforming ideas into functional, elegant websites. Whether it's optimizing performance, implementing new features, or troubleshooting issues, I approach each challenge with enthusiasm and a commitment to delivering high-quality solutions.
+**Methods:** Machine Learning, Causal Inference, LLM Fine-tuning, AI Evaluation, Quantitative Methods, Regression, Survey Data Analysis
 
-## Global Perspective, Local Impact
+**Policy:** AI Governance, Energy Policy, Agent-based Modelling
 
-Living in Estonia has not only influenced my appreciation for nature and culture but has also shaped my approach to web development. I understand the importance of creating digital solutions that resonate with local audiences while maintaining a global perspective.
+## Elsewhere
 
-## Continuous Learning
+[GitHub](https://github.com/adarsht27) · [Hugging Face](https://huggingface.co/AdarshT) · [LinkedIn](https://www.linkedin.com/in/adarsht/)
 
-The dynamic nature of the tech industry inspires me to stay up-to-date with the latest trends and advancements. I'm always eager to expand my skill set and embrace emerging technologies that enhance the functionality and aesthetics of the websites I create.
-
-## Collaboration and Communication
-
-I believe in the power of collaboration and effective communication. Whether working with clients, designers, or fellow developers, I value clear communication to ensure the success of every project.
-
-## Get in Touch
-
-Are you looking to elevate your online presence or bring your digital ideas to life? I'd love to hear from you! Feel free to reach out for collaboration, consultation, or just a friendly chat about all things web development.
-
-_Let's build something amazing together!_
+I am always open to conversations about policy, data, and where the two collide.

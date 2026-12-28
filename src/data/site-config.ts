@@ -1,20 +1,10 @@
-import avatar from '../assets/images/avatar.jpg';
-import hero from '../assets/images/hero.jpg';
 import type { SiteConfig } from '../types';
 
 const siteConfig: SiteConfig = {
-    website: 'https://example.com',
-    avatar: {
-        src: avatar,
-        alt: 'Ethan Donovan'
-    },
-    title: 'Dante',
-    subtitle: 'Minimal Astro.js theme',
-    description: 'Astro.js and Tailwind CSS theme for blog and portfolio by justgoodui.com',
-    image: {
-        src: '/dante-preview.jpg',
-        alt: 'Dante - Astro.js and Tailwind CSS theme'
-    },
+    website: 'https://adarsht27.github.io',
+    title: 'Adarsh Tripathi',
+    subtitle: 'Public policy, Machine learning and AI evaluations',
+    description: 'Adarsh Tripathi is an MPP and MDS student at the Hertie School in Berlin, working on public policy, machine learning and AI evaluation.',
     headerNavLinks: [
         {
             text: 'Home',
@@ -25,67 +15,38 @@ const siteConfig: SiteConfig = {
             href: '/projects'
         },
         {
-            text: 'Blog',
+            text: 'Writing',
             href: '/blog'
         },
         {
-            text: 'Tags',
-            href: '/tags'
-        }
-    ],
-    footerNavLinks: [
-        {
             text: 'About',
             href: '/about'
-        },
-        {
-            text: 'Contact',
-            href: '/contact'
-        },
-        {
-            text: 'Terms',
-            href: '/terms'
-        },
-        {
-            text: 'Download theme',
-            href: 'https://github.com/JustGoodUI/dante-astro-theme'
         }
     ],
+    footerNavLinks: [],
     socialLinks: [
         {
-            text: 'Dribbble',
-            href: 'https://dribbble.com/'
+            text: 'GitHub',
+            href: 'https://github.com/adarsht27'
         },
         {
-            text: 'Instagram',
-            href: 'https://instagram.com/'
+            text: 'Hugging Face',
+            href: 'https://huggingface.co/AdarshT'
         },
         {
-            text: 'X/Twitter',
-            href: 'https://twitter.com/'
+            text: 'LinkedIn',
+            href: 'https://www.linkedin.com/in/adarsht/'
         }
     ],
     hero: {
-        title: 'Hi There & Welcome to My Corner of the Web!',
-        text: "I'm **Ethan Donovan**, a web developer at Amazing Studio, dedicated to the realms of collaboration and artificial intelligence.\nMy approach involves embracing intuition, conducting just enough research, and leveraging aesthetics as a catalyst for exceptional products.\nI have a profound appreciation for top-notch software, visual design, and the principles of product-led growth.\n\nFeel free to explore some of my coding endeavors on [GitHub](https://github.com/JustGoodUI/dante-astro-theme) or follow me on [Twitter/X](https://twitter.com/justgoodui).",
-        image: {
-            src: hero,
-            alt: 'A person sitting at a desk in front of a computer'
-        },
+        title: 'Hi, I am Adarsh.',
+        text: "I am an **MPP and MDS student at the Hertie School in Berlin**, working at the intersection of public policy, machine learning and AI evaluation.\nRight now I evaluate AI systems in an experimental setting, fine-tune small language models on Hugging Face, and study how algorithmic systems shape policy outcomes.\n\nYou can find my code on [GitHub](https://github.com/adarsht27) and my models on [Hugging Face](https://huggingface.co/AdarshT).",
         actions: [
             {
-                text: 'Get in Touch',
-                href: '/contact'
+                text: 'See my projects',
+                href: '/projects'
             }
         ]
-    },
-    subscribe: {
-        enabled: true,
-        title: 'Subscribe to Dante Newsletter',
-        text: 'One update per week. All the latest posts directly in your inbox.',
-        form: {
-            action: '#'
-        }
     },
     postsPerPage: 8,
     projectsPerPage: 8
