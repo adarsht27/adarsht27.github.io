@@ -1,7 +1,12 @@
+import avatar from '../assets/images/avatar.jpg';
 import type { SiteConfig } from '../types';
 
 const siteConfig: SiteConfig = {
     website: 'https://adarsht27.github.io',
+    avatar: {
+        src: avatar,
+        alt: 'Portrait of Adarsh Tripathi'
+    },
     title: 'Adarsh Tripathi',
     subtitle: 'Public policy, Machine learning and AI evaluations',
     description: 'Adarsh Tripathi is an MPP and MDS student at the Hertie School in Berlin, working on public policy, machine learning and AI evaluation.',

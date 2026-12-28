@@ -5,6 +5,8 @@ publishDate: 'May 10 2026'
 isFeatured: true
 ---
 
+![Overview page of the AI Governance Compass, showing modules for EU risk tiers, general-purpose AI models, the UK framework, an EU vs UK comparison, a timeline and a self-assessment](../../assets/images/compass-overview.png)
+
 **Problem.** The EU AI Act and the UK's principles-based approach regulate AI in very different ways. Researchers, policy professionals and compliance teams need a clear, current view of both, and the official texts are hard to navigate.
 
 **Method.** I built the tool alongside my Master's of Public policy thesis on how organisations in Germany and the UK structure internal AI governance under these two frameworks. It covers the EU risk tiers, obligations for general-purpose AI models, the UK's five cross-sectoral principles, a 15-dimension EU vs UK comparison framed with institutional isomorphism, and a timeline of enforcement dates. Each piece of regulatory content carries its source and the date it was last checked. The rules are tested, and a weekly automated check watches the official sources.
