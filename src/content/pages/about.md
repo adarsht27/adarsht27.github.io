@@ -5,7 +5,7 @@ seo:
   description: Background, methods and skills of Adarsh Tripathi, MDS student at the Hertie School in Berlin.
 ---
 
-I am an MPP and MDS student at the Hertie School in Berlin. Trained as Public Policy and worked as Bureaucrat, my work sits where public policy, machine learning and AI evaluation come together. Currently I evaluate AI systems in experimental settings, fine-tune language models on Hugging Face, and study how algorithmic systems shape policy outcomes.
+I trained in public policy and have worked as a bureaucrat. That is the lens I bring to machine learning and AI evaluation.
 
 ## Background
 
@@ -25,9 +25,5 @@ I am an MPP and MDS student at the Hertie School in Berlin. Trained as Public Po
 **Methods:** Machine Learning, Causal Inference, LLM Fine-tuning, AI Evaluation, Quantitative Methods, Regression, Survey Data Analysis
 
 **Policy:** AI Governance, Energy Policy, Agent-based Modelling
-
-## Elsewhere
-
-[GitHub](https://github.com/adarsht27) · [Hugging Face](https://huggingface.co/AdarshT) · [LinkedIn](https://www.linkedin.com/in/adarsht/)
 
 I am always open to conversations about policy, data, and where the two collide.

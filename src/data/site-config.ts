@@ -49,8 +49,7 @@ const siteConfig: SiteConfig = {
         }
     ],
     hero: {
-        title: 'Hi, I am Adarsh.',
-        text: "I am an **MPP and MDS student at the Hertie School in Berlin**, working at the intersection of public policy, machine learning and AI evaluation.\nRight now I evaluate AI systems in an experimental setting, fine-tune small language models on Hugging Face, and study how algorithmic systems shape policy outcomes.\n\nYou can find my code on [GitHub](https://github.com/adarsht27) and my models on [Hugging Face](https://huggingface.co/AdarshT).",
+        text: "**MPP and MDS student at the Hertie School in Berlin.** Right now I evaluate AI systems in an experimental setting, fine-tune small language models on Hugging Face, and study how algorithmic systems shape policy outcomes.",
         actions: [
             {
                 text: 'See my projects',
