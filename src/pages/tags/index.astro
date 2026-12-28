@@ -1,6 +1,5 @@
 ---
 import ArrowRight from '../../assets/icons/arrow-right.svg';
-import Subscribe from '../../components/Subscribe.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getAllTags, getPostsByTag, getPublishedPosts } from '../../utils/data-utils';
 
@@ -36,5 +35,4 @@ const tags = getAllTags(posts).sort((tagA, tagB) => {
             </a>
         );
     })}
-    <Subscribe class="my-16 sm:my-24" />
 </BaseLayout>

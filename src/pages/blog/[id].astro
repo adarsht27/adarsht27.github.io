@@ -3,7 +3,6 @@ import { type CollectionEntry, render } from 'astro:content';
 import Button from '../../components/Button.astro';
 import FormattedDate from '../../components/FormattedDate.astro';
 import PostPreview from '../../components/PostPreview.astro';
-import Subscribe from '../../components/Subscribe.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { slugify } from '../../utils/common-utils';
 import { getPublishedPosts } from '../../utils/data-utils';
@@ -73,7 +72,6 @@ const shareUrl = new URL(Astro.url.pathname, Astro.site).href;
             {prevPost && <PostPreview post={prevPost} class="mb-10 sm:mb-12" headingLevel="h3" />}
         </div>
     )}
-    <Subscribe class="my-16 sm:my-24" />
 </BaseLayout>
 
 <script>

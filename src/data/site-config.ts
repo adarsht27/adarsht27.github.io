@@ -1,4 +1,5 @@
 import avatar from '../assets/images/avatar.jpg';
+import ogCard from '../assets/images/og-card.png';
 import type { SiteConfig } from '../types';
 
 const siteConfig: SiteConfig = {
@@ -8,6 +9,10 @@ const siteConfig: SiteConfig = {
         alt: 'Portrait of Adarsh Tripathi'
     },
     title: 'Adarsh Tripathi',
+    image: {
+        src: ogCard,
+        alt: 'Adarsh Tripathi: Public policy, Machine learning and AI evaluation'
+    },
     subtitle: 'Public policy, Machine learning and AI evaluations',
     description: 'Adarsh Tripathi is an MPP and MDS student at the Hertie School in Berlin, working on public policy, machine learning and AI evaluation.',
     headerNavLinks: [

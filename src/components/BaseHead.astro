@@ -4,6 +4,7 @@ import newsreaderWoff2 from '@fontsource-variable/newsreader/files/newsreader-la
 import { getImage } from 'astro:assets';
 import siteConfig from '../data/site-config';
 import type { ImageInput } from '../types';
+import { getPublishedPosts } from '../utils/data-utils';
 
 import '../styles/global.css';
 
@@ -46,6 +47,8 @@ if (image?.src) {
  * Trailing slashes follow the user's Astro configuration.
  */
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+// Advertise the feed only once there is a published post.
+const hasPosts = (await getPublishedPosts()).length > 0;
 ---
 
 <!-- High Priority Global Metadata -->
@@ -61,7 +64,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 <!-- Low Priority Global Metadata -->
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="sitemap" href="/sitemap-index.xml" />
-<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS" />
+{hasPosts && <link rel="alternate" type="application/rss+xml" href="/rss.xml" title="RSS" />}
 
 <!-- Page Metadata -->
 <link rel="canonical" href={canonicalURL} />

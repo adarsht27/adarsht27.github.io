@@ -1,7 +1,7 @@
 {
-    "name": "dante-astro-theme",
+    "name": "adarsht27-github-io",
     "type": "module",
-    "version": "2.2.0",
+    "version": "0.1.0",
     "engines": {
         "node": ">=22.23.4"
     },
