@@ -5,6 +5,8 @@ publishDate: 'Apr 10 2026'
 isFeatured: false
 ---
 
+![Line charts from simulated data: quarterly earnings and job postings for high and low AI-exposure occupations move together until ChatGPT's launch, then the high-exposure group falls](../../assets/images/did-parallel-trends.png)
+
 **Problem.** Did the release of ChatGPT in November 2022 reduce earnings for freelancers in occupations most exposed to AI, such as writers, editors and translators?
 
 **Method.** A difference-in-differences design. High AI-exposure occupations are the treatment group and low-exposure occupations such as plumbers and electricians are the control. Exposure scores come from Felten, Raj and Seamans (2023). I used two-way fixed effects with standard errors clustered by occupation, then checked parallel trends, ran a placebo test with a fake treatment date, and plotted an event study.

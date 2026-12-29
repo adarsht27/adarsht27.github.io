@@ -6,6 +6,8 @@ isFeatured: true
 order: 4
 ---
 
+![Diagram: 6,871 Indian recipes are used to fine-tune Llama 3.2 3B with LoRA; the model turns a dish name into a structured recipe](/diagrams/recipe-model.svg)
+
 **Problem.** General-purpose language models handle regional Indian dishes unevenly. I wanted to see how far a small model could be pushed with targeted fine-tuning, and to learn the full fine-tuning workflow end to end.
 
 **Method.** I trained a LoRA adapter on `Llama-3.2-3B-Instruct` with Unsloth, using 6,871 traditional and regional Indian recipes from the `nf-analyst/indian_recipe` dataset.
