@@ -3,6 +3,7 @@ title: 'Llama-3.2-3B-Indian-Recipes: a fine-tuned recipe model'
 description: A LoRA adapter on Llama-3.2-3B-Instruct that turns a dish name into a structured Indian recipe.
 publishDate: 'Oct 09 2026'
 isFeatured: true
+order: 4
 ---
 
 **Problem.** General-purpose language models handle regional Indian dishes unevenly. I wanted to see how far a small model could be pushed with targeted fine-tuning, and to learn the full fine-tuning workflow end to end.

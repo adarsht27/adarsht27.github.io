@@ -17,16 +17,8 @@ const siteConfig: SiteConfig = {
     description: 'Adarsh Tripathi is an MPP and MDS student at the Hertie School in Berlin, working on public policy, machine learning and AI evaluation.',
     headerNavLinks: [
         {
-            text: 'Home',
+            text: 'Work',
             href: '/'
-        },
-        {
-            text: 'Projects',
-            href: '/projects'
-        },
-        {
-            text: 'Writing',
-            href: '/blog'
         },
         {
             text: 'About',
@@ -49,13 +41,7 @@ const siteConfig: SiteConfig = {
         }
     ],
     hero: {
-        text: "**MPP and MDS student at the Hertie School in Berlin.** Right now I evaluate AI systems in an experimental setting, fine-tune small language models on Hugging Face, and study how algorithmic systems shape policy outcomes.",
-        actions: [
-            {
-                text: 'See my projects',
-                href: '/projects'
-            }
-        ]
+        text: "**MPP and MDS student at the Hertie School in Berlin.**\n\n**Now:** evaluating AI systems, fine-tuning small language models, and studying how algorithmic systems shape policy outcomes."
     },
     postsPerPage: 8,
     projectsPerPage: 8

@@ -12,19 +12,23 @@ const posts = await getPublishedPosts();
 const featuredPosts = posts.filter(({ data }) => data.isFeatured);
 
 const projects = (await getCollection('projects')).sort(sortItemsByDateDesc);
-const featuredProjects = projects.filter(({ data }) => data.isFeatured);
+// Home stays short: four featured projects, lowest `order` first.
+const featuredProjects = projects
+    .filter(({ data }) => data.isFeatured)
+    .sort((a, b) => a.data.order - b.data.order)
+    .slice(0, 4);
 ---
 
 <BaseLayout description={siteConfig.description}>
     <Hero {...siteConfig.hero} />
     {featuredProjects?.length > 0 && (
         <div class="mb-16 sm:mb-24">
-            <h2 class="mb-12 font-serif text-xl italic sm:mb-16 sm:text-2xl">Projects</h2>
+            <h2 class="mb-12 font-serif text-xl italic sm:mb-16 sm:text-2xl">Selected work</h2>
             {featuredProjects.map((project) => (
                 <ProjectPreview project={project} class="mb-10 sm:mb-12" headingLevel="h3" />
             ))}
             <div class="mt-12 sm:mt-16">
-                <Button href="/projects">View All Projects</Button>
+                <Button href="/projects">All work →</Button>
             </div>
         </div>
     )}

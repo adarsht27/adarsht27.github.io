@@ -3,6 +3,7 @@ title: 'AI Governance Compass: an EU AI Act and UK framework explorer'
 description: An interactive tool that explains EU AI Act obligations and the UK's principles-based approach, with a self-assessment.
 publishDate: 'May 10 2026'
 isFeatured: true
+order: 1
 ---
 
 ![Overview page of the AI Governance Compass, showing modules for EU risk tiers, general-purpose AI models, the UK framework, an EU vs UK comparison, a timeline and a self-assessment](../../assets/images/compass-overview.png)

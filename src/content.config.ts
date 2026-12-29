@@ -48,6 +48,7 @@ const projects = defineCollection({
             description: z.string().optional(),
             publishDate: z.coerce.date(),
             isFeatured: z.boolean().default(false),
+            order: z.number().default(99),
             seo: seoSchema(image).optional()
         })
 });

@@ -2,7 +2,7 @@
 title: 'Did ChatGPT hurt freelance writers? A difference-in-differences demo'
 description: A difference-in-differences learning project on ChatGPT's November 2022 release and simulated freelance earnings.
 publishDate: 'Apr 10 2026'
-isFeatured: true
+isFeatured: false
 ---
 
 **Problem.** Did the release of ChatGPT in November 2022 reduce earnings for freelancers in occupations most exposed to AI, such as writers, editors and translators?

@@ -3,6 +3,7 @@ title: 'Modelling foreign disinformation spread in EU information ecosystems'
 description: An agent-based model of FIMI diffusion that extends the SBFC framework to compare vulnerable and resilient information environments.
 publishDate: 'Apr 05 2026'
 isFeatured: true
+order: 2
 ---
 
 **Problem.** The EU faces systematic Foreign Information Manipulation and Interference (FIMI) campaigns. Most counter-FIMI tools detect individual false claims. The structural question is harder: which interventions build resilience most cost-effectively at scale?

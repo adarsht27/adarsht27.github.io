@@ -3,6 +3,7 @@ title: 'Did Jan Dhan reduce poverty? An instrumental variables study'
 description: A causal inference project on whether India's PMJDY bank-account expansion reduced poverty, using simulated district data.
 publishDate: 'Apr 11 2026'
 isFeatured: true
+order: 3
 ---
 
 **Problem.** India's Pradhan Mantri Jan Dhan Yojana (2014) opened over 200 million bank accounts across 640 districts in under two years. Did that expansion cause poverty to fall, or do richer districts simply adopt digital finance faster? A plain regression cannot tell, because district prosperity drives both.
