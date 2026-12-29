@@ -17,8 +17,16 @@ const siteConfig: SiteConfig = {
     description: 'Adarsh Tripathi is an MPP and MDS student at the Hertie School in Berlin, working on public policy, machine learning and AI evaluation.',
     headerNavLinks: [
         {
-            text: 'Work',
+            text: 'Home',
             href: '/'
+        },
+        {
+            text: 'Projects',
+            href: '/projects'
+        },
+        {
+            text: 'Writing',
+            href: '/blog'
         },
         {
             text: 'About',
