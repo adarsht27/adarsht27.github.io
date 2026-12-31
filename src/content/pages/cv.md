@@ -77,15 +77,15 @@ Across these roles:
 
 *Bhopal · August to December 2015*
 
-- Moderated a short-term study course in sustainable energy for more than 150 students.
+- Organised and moderated a short-term study course in sustainable energy for more than 150 students, and ran its examination.
 - Set up study and discussion groups for collaborative learning.
 
 ## Research and publications
 
-- Research and survey for a pilot project and report on uplifting farmers' income, Office of the District Magistrate, Chhatarpur, for the Prime Minister's Awards 2019.
+- Survey and evaluation of a district and NITI Aayog pilot project to raise farmers' income, under the national Doubling Farmers' Income programme, Office of the District Magistrate, Chhatarpur, for the Prime Minister's Awards 2019.
 - Bachelor's thesis (2017): *A study for location of store-based retail in urban areas: a case study of apparel market areas in Kanpur.* [doi:10.5281/zenodo.8351170](https://doi.org/10.5281/zenodo.8351170)
 - *Smart Neighbourhood: A way to sustainable development.* XVI International Conference on "Governance: Changing Paradigms" (2015). [doi:10.5281/zenodo.8320874](https://doi.org/10.5281/zenodo.8320874)
 
 ## Languages
 
-English (C1), Hindi (native), Punjabi (working proficiency), German (A2/B1, learning).
+English (C1), Hindi (native), Punjabi (working proficiency), Sanskrit (working knowledge), German (A2/B1, learning).
